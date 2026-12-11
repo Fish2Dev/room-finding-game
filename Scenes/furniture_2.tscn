@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cl4c34wxf34tt"]
+
+[ext_resource type="Script" uid="uid://j7rdnjxvqlym" path="res://Scripts/furniture_2.gd" id="1_fpf2l"]
+
+[node name="furniture2" type="StaticBody2D" unique_id=1266214407]
+input_pickable = true
+script = ExtResource("1_fpf2l")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
